@@ -103,3 +103,9 @@ PDF-automation/
     ├── sandbox.py           # Sandboxed execution context (Ctx)
     └── pdf_skills.py        # Predefined PDF modification skills
 ```
+
+
+## Companion utilities
+
+- [PYQ and Drive tools](tools/pyq-drive/README.md)
+- [NVIDIA API examples](tools/nvidia-clients/README.md)
