@@ -1,6 +1,6 @@
-# PDF Modification & Automation Tool
+# PDF Automation Toolkit
 
-An intelligent PDF modification system with predefined core skills and Google Gemini AI model integration.
+A Python toolkit for deterministic PDF processing with Claude and Gemini tool-calling interfaces, inspectable plans, confirmation prompts, and sandboxed file access.
 
 ---
 
